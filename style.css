@@ -1083,3 +1083,42 @@ grid-template-columns:1fr;
 
 
 }
+
+/* Mobile Profile Popup Fix */
+@media (max-width:768px){
+
+    .profile-card{
+        width:90vw;
+        height:80vh;
+    }
+
+
+    .card-face{
+        padding:20px;
+    }
+
+
+    #profile-image{
+
+        width:220px;
+        height:280px;
+
+        margin-top:30px;
+
+    }
+
+
+    .close-btn{
+
+        position:fixed;
+
+        top:20px;
+        right:20px;
+
+        z-index:2000;
+
+        font-size:32px;
+
+    }
+
+}
