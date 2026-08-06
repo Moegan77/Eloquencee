@@ -1000,49 +1000,56 @@ grid-template-columns:1fr;
 /* Mobile Responsive Fix */
 @media (max-width: 768px) {
 
-    /* Class Members */
-    .members-container {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
-        padding: 10px;
+    /* Fix entire page width */
+    * {
+        box-sizing: border-box;
     }
 
-    .member-card {
-        width: 100%;
-        max-width: 160px;
-        margin: auto;
+    body {
+        overflow-x: hidden;
     }
 
 
-    /* Class Structure */
+    /* CLASS STRUCTURE */
+    .class-structure,
     .structure-container {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
         width: 100%;
-        padding: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
     }
+
 
     .structure-card {
+        width: 140px;
+        height: auto;
+    }
+
+
+    /* CLASS MEMBERS */
+    .class-members,
+    .members-container {
         width: 100%;
-        max-width: 160px;
-        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: center;
+        gap: 15px;
+        padding: 10px;
+    }
+
+
+    .member-card {
+        width: 150px;
     }
 
 
     /* Images */
-    .member-card img,
-    .structure-card img {
-        width: 100px;
-        height: 100px;
+    .structure-card img,
+    .member-card img {
+        width: 90px;
+        height: 90px;
         object-fit: cover;
-    }
-
-
-    /* Prevent horizontal scrolling */
-    body {
-        overflow-x: hidden;
     }
 
 }
