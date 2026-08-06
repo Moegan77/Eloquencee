@@ -997,59 +997,89 @@ grid-template-columns:1fr;
     transform:scale(1.2);
 }
 
-/* Mobile Responsive Fix */
-@media (max-width: 768px) {
+/* =========================
+   MOBILE FIX
+========================= */
 
-    /* Fix entire page width */
-    * {
-        box-sizing: border-box;
-    }
+@media (max-width:768px){
 
-    body {
-        overflow-x: hidden;
-    }
-
-
-    /* CLASS STRUCTURE */
-    .class-structure,
-    .structure-container {
-        width: 100%;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
+    body{
+        overflow-x:hidden;
     }
 
 
-    .structure-card {
-        width: 140px;
-        height: auto;
+    /* =====================
+       CLASS STRUCTURE
+    ===================== */
+
+    .structure-row{
+
+        display:flex;
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:20px;
+
+        width:100%;
+
     }
 
 
-    /* CLASS MEMBERS */
-    .class-members,
-    .members-container {
-        width: 100%;
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        justify-items: center;
-        gap: 15px;
-        padding: 10px;
+    .position-card{
+
+        width:160px;
+
+        padding:15px;
+
     }
 
 
-    .member-card {
-        width: 150px;
+    .position-card img,
+    .profile-picture{
+
+        width:90px;
+
+        height:90px;
+
     }
 
 
-    /* Images */
-    .structure-card img,
-    .member-card img {
-        width: 90px;
-        height: 90px;
-        object-fit: cover;
+
+    /* =====================
+       YEARBOOK MEMBERS
+    ===================== */
+
+    .yearbook-grid{
+
+        display:grid;
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:15px;
+
+        width:100%;
+
+        padding:10px;
+
     }
+
+
+    .member-card{
+
+        width:100%;
+
+    }
+
+
+    .member-card img{
+
+        width:90px;
+
+        height:90px;
+
+    }
+
 
 }
